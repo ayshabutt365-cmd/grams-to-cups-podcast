@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Grams to Cups with Muse</title>
+    <link>https://gramscups.com/</link>
+    <language>en</language>
+    <description>A short show for home bakers: why weighing beats scooping, and the grams-to-cups conversions for flour, sugar, butter, milk, honey, oats and cocoa. From Grams to Cups.</description>
+    <itunes:author>Aysha Butt</itunes:author>
+    <itunes:summary>A short show for home bakers: why weighing beats scooping, and the grams-to-cups conversions for flour, sugar, butter, milk, honey, oats and cocoa. From Grams to Cups.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Aysha Butt</itunes:name>
+      <itunes:email>ayshabutt365@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>ayshabutt365@gmail.com (Aysha Butt)</managingEditor>
+    <itunes:image href="https://ayshabutt365-cmd.github.io/grams-to-cups-podcast/cover.png"/>
+    <itunes:category text="Arts">
+      <itunes:category text="Food"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://ayshabutt365-cmd.github.io/grams-to-cups-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Grams to Cups — Why Weighing Beats Scooping</title>
+      <description>Muse and Alex explain why weighing flour beats scooping, with the seven conversions every home baker needs</description>
+      <itunes:summary>Muse and Alex explain why weighing flour beats scooping, with the seven conversions every home baker needs: flour 120g per cup, sugar 200g, butter 227g, milk 240g, honey 340g, rolled oats 90g and cocoa 100g.</itunes:summary>
+      <enclosure url="https://muse.ai/podcasts/media/1349067388296679/0c2d4c76-60a3-4a32-b051-adc8cfd5e56b/ep-4829f8db-f77e-4d74-88f3-9039857a0739.mp3" length="5357694" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1349067388296679/0c2d4c76-60a3-4a32-b051-adc8cfd5e56b/ep-4829f8db-f77e-4d74-88f3-9039857a0739.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 17:12:05 GMT</pubDate>
+      <itunes:duration>333</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Aysha Butt</itunes:author>
+    </item>
+  </channel>
+</rss>
